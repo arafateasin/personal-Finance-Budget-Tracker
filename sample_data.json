@@ -1,0 +1,91 @@
+{
+  "income": [
+    {
+      "source": "Monthly Allowance",
+      "amount": 800.0,
+      "date": "2025-07-01"
+    },
+    {
+      "source": "Part-time Job",
+      "amount": 1200.0,
+      "date": "2025-07-15"
+    },
+    {
+      "source": "Scholarship",
+      "amount": 400.0,
+      "date": "2025-07-01"
+    }
+  ],
+  "expenses": [
+    {
+      "category": "Food",
+      "description": "Breakfast at cafeteria",
+      "amount": 8.5,
+      "date": "2025-07-02"
+    },
+    {
+      "category": "Transportation",
+      "description": "Bus fare to campus",
+      "amount": 5.0,
+      "date": "2025-07-02"
+    },
+    {
+      "category": "Food",
+      "description": "Lunch with friends",
+      "amount": 15.0,
+      "date": "2025-07-03"
+    },
+    {
+      "category": "Education",
+      "description": "Python programming book",
+      "amount": 45.0,
+      "date": "2025-07-05"
+    },
+    {
+      "category": "Entertainment",
+      "description": "Movie tickets",
+      "amount": 25.0,
+      "date": "2025-07-06"
+    },
+    {
+      "category": "Food",
+      "description": "Dinner at restaurant",
+      "amount": 32.0,
+      "date": "2025-07-07"
+    },
+    {
+      "category": "Transportation",
+      "description": "Grab to mall",
+      "amount": 12.0,
+      "date": "2025-07-08"
+    },
+    {
+      "category": "Shopping",
+      "description": "New clothes",
+      "amount": 75.0,
+      "date": "2025-07-10"
+    },
+    {
+      "category": "Health",
+      "description": "Vitamins",
+      "amount": 25.0,
+      "date": "2025-07-12"
+    },
+    {
+      "category": "Bills",
+      "description": "Phone bill",
+      "amount": 50.0,
+      "date": "2025-07-15"
+    }
+  ],
+  "categories": {
+    "Food": 55.5,
+    "Transportation": 17.0,
+    "Entertainment": 25.0,
+    "Education": 45.0,
+    "Health": 25.0,
+    "Shopping": 75.0,
+    "Bills": 50.0,
+    "Others": 0.0
+  }
+}
